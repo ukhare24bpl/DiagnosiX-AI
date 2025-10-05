@@ -1,4 +1,4 @@
-# HOS-AI
+# DiagnosiX-AI
 Our project provides a comprehensive healthcare solution through an integrated website. Users can easily book appointments with nearby hospitals, consult with doctors, and access medication information. The platform also features one-click ambulance booking, a user-friendly application, and an interactive chat box for real-time assistance. With robust API integration, we ensure enhanced functionality and connectivity, making healthcare more accessible and user-friendly. Our platform bridges the gap between providers and patients, prioritizing convenience and community care delivery. Join us in transforming healthcare access and experience the future of healthcare today.
 
 Objeectives:
